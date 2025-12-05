@@ -1,0 +1,40 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+    "solution": {
+        "name": "modern-toolbox-client-side-solution",
+        "id": "5d2a263b-ee4b-4ff5-8b88-2873bd5342b0",
+        "version": "1.0.44.0",
+        "includeClientSideAssets": true,
+        "skipFeatureDeployment": true,
+        "isDomainIsolated": false,
+        "developer": {
+            "name": "",
+            "websiteUrl": "",
+            "privacyUrl": "",
+            "termsOfUseUrl": "",
+            "mpnId": "Undefined-1.19.0"
+        },
+        "metadata": {
+            "shortDescription": {
+                "default": "modern-toolbox description"
+            },
+            "longDescription": {
+                "default": "modern-toolbox description"
+            },
+            "screenshotPaths": [],
+            "videoUrl": "",
+            "categories": []
+        },
+        "features": [
+            {
+                "title": "modern-toolbox Feature",
+                "description": "The feature that activates elements of the modern-toolbox solution.",
+                "id": "638ada96-176b-4f58-8313-66360cf6be80",
+                "version": "1.0.1.1"
+            }
+        ]
+    },
+    "paths": {
+        "zippedPackage": "solution/modern-toolbox.sppkg"
+    }
+}

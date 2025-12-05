@@ -1,0 +1,11 @@
+.copyIcon{
+  font-size: 0.875rem;
+}
+
+.copyBtn {
+  cursor: pointer;
+  font-weight: 500;
+  &:hover{
+    color: "[theme: themePrimary, default: #0078d7]";
+  }
+}

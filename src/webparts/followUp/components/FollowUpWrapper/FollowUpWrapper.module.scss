@@ -1,0 +1,21 @@
+.tabList {
+  margin-bottom: 1.5rem;
+}
+
+.followUpListsContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  flex-wrap: nowrap;
+}
+
+.projectListContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.projectListRow {
+  display: flex;
+  align-self: flex-end;
+}

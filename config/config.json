@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "my-toolbox-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/myToolbox/MyToolboxWebPart.js",
+          "manifest": "./src/webparts/myToolbox/MyToolboxWebPart.manifest.json"
+        }
+      ]
+    },
+    "admin-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/admin/AdminWebPart.js",
+          "manifest": "./src/webparts/admin/AdminWebPart.manifest.json"
+        }
+      ]
+    },
+    "follow-up-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/followUp/FollowUpWebPart.js",
+          "manifest": "./src/webparts/followUp/FollowUpWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MyToolboxWebPartStrings": "lib/webparts/myToolbox/loc/{locale}.js",
+    "AdminWebPartStrings": "lib/webparts/admin/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js",
+    "FollowUpWebPartStrings": "lib/webparts/followUp/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,10 @@
+.hide {
+  display: none;
+}
+
+.filePickerInput{
+  width: 100%;
+  & > input {
+    cursor: pointer;
+  }
+}
