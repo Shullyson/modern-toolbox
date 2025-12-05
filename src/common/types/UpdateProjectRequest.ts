@@ -4,7 +4,7 @@ export interface UpdateProjectRequest {
   Title: string;
   CustomerCode: string;
   ProjectCompany: Term;
-  GTRSDepartmentId: number;
+  ProjectDepartmentId: number;
   ProjectManagerId: number;
   ProjectCreatorId: number;
   ProjectStepId: number;

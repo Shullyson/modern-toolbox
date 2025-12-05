@@ -12,7 +12,7 @@ export interface Project {
   ProjectManager: User;
   Reviewers: User[];
   ProjectStep: ProjectStep;
-  GTRSDepartment: Department;
+  ProjectDepartment: Department;
   ReferencedApplication: ReferencedApplication;
   CustomerCode?: string;
   Title: string;

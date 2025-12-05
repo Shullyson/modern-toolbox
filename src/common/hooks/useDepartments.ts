@@ -4,7 +4,7 @@ import { Department } from "../types/Department";
 import useToast from "./useToast";
 import useServices from "./useServices";
 
-const useGTRSDepartments = (): IUseGTRSDepartments => {
+const useDepartments = (): IUseDepartments => {
   const { showToast } = useToast();
   const { departmentsService } = useServices();
 
@@ -30,10 +30,10 @@ const useGTRSDepartments = (): IUseGTRSDepartments => {
   return { departments, loading, getDepartments };
 };
 
-export interface IUseGTRSDepartments {
+export interface IUseDepartments {
   departments: Department[];
   loading: boolean;
   getDepartments: () => Promise<void>;
 }
 
-export default useGTRSDepartments;
+export default useDepartments;

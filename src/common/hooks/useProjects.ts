@@ -102,7 +102,7 @@ const useProjects = (filter: string): IUseProjects => {
         ProjectCompany: project.ProjectCompany.Label
           ? project.ProjectCompany
           : undefined,
-        GTRSDepartmentId: project.GTRSDepartment.Id,
+        ProjectDepartmentId: project.ProjectDepartment.Id,
         ProjectManagerId: project.ProjectManager.Id,
         ProjectCreatorId: project.ProjectCreator.Id,
         ProjectStepId: project.ProjectStep.Id,

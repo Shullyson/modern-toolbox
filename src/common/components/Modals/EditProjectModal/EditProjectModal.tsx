@@ -43,7 +43,7 @@ import CustomPersona from "../../Persona/Persona";
 import { useFormik } from "formik";
 import PeoplePicker from "../../PeoplePicker/PeoplePicker";
 import useUsers from "../../../hooks/useUsers";
-import useGTRSDepartments from "../../../hooks/useGTRSDepartments";
+import useDepartments from "../../../hooks/useDepartments";
 import CustomDropdown from "../../Dropdown/Dropdown";
 import useProjectTypes from "../../../hooks/useProjectTypes";
 import TaxonomyPicker from "../../TaxonomyPicker/TaxonomyPicker";
@@ -61,7 +61,7 @@ const EditProjectModal: React.FC<IEditProjectModal> = ({
   previousProjectStep,
   getProjectById,
 }) => {
-  const departments = useGTRSDepartments();
+  const departments = useDepartments();
   const projectTypes = useProjectTypes();
   const referencedApplications = useReferencedApplications();
   const users = useUsers();
@@ -106,7 +106,7 @@ const EditProjectModal: React.FC<IEditProjectModal> = ({
     <>
       <Toolbar className={styles.toolbar}>
         <div>
-          {((project.ProjectStep?.Id > ProjectSteps.SentToGTRS &&
+          {((project.ProjectStep?.Id > ProjectSteps.SubmittedForApproval &&
             project.ProjectStep?.Id <= ProjectSteps.SentToCustomer) || (
               project.ProjectStep?.Id === ProjectSteps.Closed
             )) && (
@@ -353,12 +353,12 @@ const EditProjectModal: React.FC<IEditProjectModal> = ({
                     <CustomDropdown
                       items={departments.departments}
                       isLoading={departments.loading}
-                      name={"GTRSDepartment"}
-                      value={formik.values.GTRSDepartment}
+                      name={"ProjectDepartment"}
+                      value={formik.values.ProjectDepartment}
                       onChange={formik.setFieldValue}
                     />
                   ) : (
-                    <p>{project?.GTRSDepartment?.Title ?? "-"}</p>
+                    <p>{project?.ProjectDepartment?.Title ?? "-"}</p>
                   )}
                 </Field>
 

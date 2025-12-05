@@ -27,7 +27,7 @@ import {
 import { useFormik } from "formik";
 import * as React from "react";
 
-import useGTRSDepartments from "../../../hooks/useGTRSDepartments";
+import useDepartments from "../../../hooks/useDepartments";
 import PeoplePicker from "../../PeoplePicker/PeoplePicker";
 import styles from "./CreateProjectModal.module.scss";
 import FilePicker from "../../FilePicker/FilePicker";
@@ -49,7 +49,7 @@ const CreateProjectModal: React.FC<ICreateProjectModal> = ({
   createProject,
 }) => {
   const { hideModal } = useModal();
-  const departments = useGTRSDepartments();
+  const departments = useDepartments();
   const projectTypes = useProjectTypes();
   const referencedApplications = useReferencedApplications();
   const users = useUsers();
@@ -60,7 +60,7 @@ const CreateProjectModal: React.FC<ICreateProjectModal> = ({
     projectFile: undefined,
     referencedApplication: undefined,
     projectManagerId: undefined,
-    GTRSDepartment: undefined,
+    ProjectDepartment: undefined,
     ProjectCompany: undefined,
     ProjectType: undefined,
     ContactPerson: undefined,
@@ -182,17 +182,17 @@ const CreateProjectModal: React.FC<ICreateProjectModal> = ({
                 </>
               }
               validationMessage={
-                formik.touched.GTRSDepartment
-                  ? formik.errors.GTRSDepartment
+                formik.touched.ProjectDepartment
+                  ? formik.errors.ProjectDepartment
                   : ""
               }
             >
               <CustomDropdown
-                name="GTRSDepartment"
+                name="ProjectDepartment"
                 items={departments.departments}
                 isLoading={departments.loading}
                 placeholder={"Select a Department"}
-                value={formik.values.GTRSDepartment}
+                value={formik.values.ProjectDepartment}
                 onChange={formik.setFieldValue}
               />
             </Field>

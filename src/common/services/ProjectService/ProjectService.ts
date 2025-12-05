@@ -55,8 +55,8 @@ export class ProjectService implements IProjectService {
           "ProjectType",
           "ReferencedApplication/Id",
           "ReferencedApplication/Title",
-          "GTRSDepartment/Id",
-          "GTRSDepartment/Title",
+          "ProjectDepartment/Id",
+          "ProjectDepartment/Title",
           "BudgetOverun"
         )
         .filter(filter)
@@ -66,7 +66,7 @@ export class ProjectService implements IProjectService {
           "ProjectManager",
           "Reviewers",
           "ReferencedApplication",
-          "GTRSDepartment",
+          "ProjectDepartment",
           "ProjectStep"
         )
         .top(PAGE_SIZE)
@@ -117,8 +117,8 @@ export class ProjectService implements IProjectService {
           "ProjectCompany",
           "ReferencedApplication/Id",
           "ReferencedApplication/Title",
-          "GTRSDepartment/Id",
-          "GTRSDepartment/Title",
+          "ProjectDepartment/Id",
+          "ProjectDepartment/Title",
           "ManDays",
           "ConsumedManDays",
           "SignOffEmail",
@@ -137,7 +137,7 @@ export class ProjectService implements IProjectService {
           "ProjectManager",
           "Reviewers",
           "ReferencedApplication",
-          "GTRSDepartment",
+          "ProjectDepartment",
           "ProjectStep",
           "Manager"
         )()) as unknown as Project;
@@ -172,7 +172,7 @@ export class ProjectService implements IProjectService {
           Filename: createProjectRequest.projectFile?.name,
           ReferencedApplicationId:
             createProjectRequest.referencedApplication?.Id,
-          GTRSDepartmentId: createProjectRequest.GTRSDepartment?.Id,
+          ProjectDepartmentId: createProjectRequest.ProjectDepartment?.Id,
           ProjectManagerId: createProjectRequest.projectManagerId,
           ProjectCreatorId: createProjectRequest.projectCreatorId,
           CustomerCode: createProjectRequest.CustomerCode,

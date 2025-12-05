@@ -1,13 +1,13 @@
 import { TabList, Tab } from "@fluentui/react-components";
 import * as React from "react";
 import FollowUpList from "../../../../common/components/FollowUpList/FollowUpList";
-import useGTRSDepartments from "../../../../common/hooks/useGTRSDepartments";
+import useDepartments from "../../../../common/hooks/useDepartments";
 import styles from "./FollowUpWrapper.module.scss";
 import { IFollowUpWrapper } from "./IFollowUpWrapper";
 import SearchBar from "../../../../common/components/SearchBar/SearchBar";
 
 const FollowUpWrapper: React.FC<IFollowUpWrapper> = ({ lists }) => {
-  const departments = useGTRSDepartments();
+  const departments = useDepartments();
   const [activeTab, setActiveTab] = React.useState("");
   const [query, setQuery] = React.useState("");
 
@@ -46,7 +46,7 @@ const FollowUpWrapper: React.FC<IFollowUpWrapper> = ({ lists }) => {
                 filter={
                   list.filter +
                   (activeTab
-                    ? ` and GTRSDepartment/Title eq '${activeTab}'`
+                    ? ` and ProjectDepartment/Title eq '${activeTab}'`
                     : "") +
                   (query
                     ? ` and (substringof('${query}', WBScode) or substringof('${query}', Title))`

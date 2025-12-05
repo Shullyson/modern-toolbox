@@ -110,7 +110,7 @@ const ProjectCard: React.FC<IProjectCard> = ({
             <Label>
               <Building16Regular /> Department
             </Label>
-            <p>{project?.GTRSDepartment?.Title ?? "-"}</p>
+            <p>{project?.ProjectDepartment?.Title ?? "-"}</p>
           </div>
 
           <div>

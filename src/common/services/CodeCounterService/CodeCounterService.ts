@@ -15,10 +15,10 @@ class CodeCounterService implements ICodeCounterService {
   ): Promise<string> {
     try {
       if (
-        !createProjectRequest.GTRSDepartment ||
+        !createProjectRequest.ProjectDepartment ||
         !createProjectRequest.referencedApplication?.Id
       )
-        throw new Error("GTRSDepartment is required");
+        throw new Error("Department is required");
       let codeLetter = (
         await this.sp.web.lists
           .getByTitle(ListTitles.ReferencedApplication)
@@ -30,7 +30,7 @@ class CodeCounterService implements ICodeCounterService {
         codeLetter = (
           await this.sp.web.lists
             .getByTitle(ListTitles.Departments)
-            .items.getById(createProjectRequest.GTRSDepartment?.Id)
+            .items.getById(createProjectRequest.ProjectDepartment?.Id)
             .select("codeLetter")()
         ).codeLetter;
 

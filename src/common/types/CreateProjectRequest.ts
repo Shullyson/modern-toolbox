@@ -7,7 +7,7 @@ export interface CreateProjectRequest {
   projectFile: File | undefined;
   referencedApplication: ReferencedApplication | undefined;
   projectManagerId: number | undefined;
-  GTRSDepartment: Department | undefined;
+  ProjectDepartment: Department | undefined;
   projectCreatorId: number | undefined;
   ProjectType: string | undefined;
   ProjectCompany: Term | undefined;
